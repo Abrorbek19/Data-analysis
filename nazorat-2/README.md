@@ -8,7 +8,6 @@
 | `joriy_nazorat_2.ipynb` | Butun tahlil (natijalari bilan, ~20 soniyada ishlaydi) |
 | `results_joriy2.json` | Hisobotdagi hamma raqam shu fayldan olingan |
 | `Joriy nazorat 2 - Toshpolatov A.docx` / `.pdf` | Hisobot |
-| `Joriy nazorat 2 taqdimot - Toshpolatov A.docx` / `.pdf` | Taqdimot |
 | `figures/` | Notebook yaratgan grafiklar |
 | `prepare_data.py` | Xom CSV dan `sales_clean.csv` ni hosil qiladi |
 
