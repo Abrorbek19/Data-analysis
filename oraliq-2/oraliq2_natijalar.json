@@ -1,0 +1,727 @@
+{
+ "n_rows": 7991,
+ "n_cust": 50,
+ "n_prod": 47,
+ "date_min": "2018-05-31",
+ "date_max": "2020-12-30",
+ "missing": 0,
+ "dup_rows": 0,
+ "dup_orderno": 0,
+ "outliers_iqr": 427,
+ "outliers_pct": 0.05343511450381679,
+ "orders_per_customer": {
+  "count": 50.0,
+  "mean": 159.8,
+  "std": 14.2,
+  "min": 135.0,
+  "25%": 151.2,
+  "50%": 157.5,
+  "75%": 167.8,
+  "max": 210.0
+ },
+ "revenue_check_maxabs": 7.275957614183426e-12,
+ "desc": {
+  "revenue": {
+   "mean": 9153.219840445501,
+   "median": 6127.82,
+   "std": 8921.152634493112,
+   "cv": 0.9746463856437765,
+   "skew": 1.5954820159816832,
+   "min": 100.5,
+   "max": 49697.92
+  },
+  "order_quantity": {
+   "mean": 4.525341008634714,
+   "median": 5.0,
+   "std": 2.3126311063400165,
+   "cv": 0.511040185021931,
+   "skew": -0.004191981719304448,
+   "min": 1,
+   "max": 8
+  },
+  "discount_applied": {
+   "mean": 0.11439431860843449,
+   "median": 0.075,
+   "std": 0.08557024977944876,
+   "cv": 0.7480288428689457,
+   "skew": 1.962186776722739,
+   "min": 0.05,
+   "max": 0.4
+  },
+  "margin": {
+   "mean": 0.28444966377191444,
+   "median": 0.2888888888888888,
+   "std": 0.17521888515757442,
+   "cv": 0.6159925901620099,
+   "skew": -0.5910424899483746,
+   "min": -0.4166778719017524,
+   "max": 0.5789473684210528
+  },
+  "lead_time_days": {
+   "mean": 20.672881992241273,
+   "median": 21.0,
+   "std": 8.295398195988083,
+   "cv": 0.4012695568572115,
+   "skew": -0.02718237241439963,
+   "min": 3,
+   "max": 38
+  },
+  "unit_price": {
+   "mean": 2284.536503566512,
+   "median": 1849.2,
+   "std": 1673.0963635202754,
+   "cv": 0.7323570277420892,
+   "skew": 0.8522144167729129,
+   "min": 167.5,
+   "max": 6566.0
+  }
+ },
+ "mode_channel": "In-Store",
+ "mode_discount": 0.05,
+ "channel_share": {
+  "In-Store": 0.413,
+  "Online": 0.303,
+  "Distributor": 0.172,
+  "Wholesale": 0.112
+ },
+ "corr_pearson": {
+  "revenue": {
+   "revenue": 1.0,
+   "order_quantity": 0.523,
+   "discount_applied": -0.091,
+   "margin": 0.042,
+   "lead_time_days": -0.004,
+   "unit_price": 0.752
+  },
+  "order_quantity": {
+   "revenue": 0.523,
+   "order_quantity": 1.0,
+   "discount_applied": -0.008,
+   "margin": 0.01,
+   "lead_time_days": -0.006,
+   "unit_price": 0.003
+  },
+  "discount_applied": {
+   "revenue": -0.091,
+   "order_quantity": -0.008,
+   "discount_applied": 1.0,
+   "margin": -0.493,
+   "lead_time_days": -0.029,
+   "unit_price": 0.014
+  },
+  "margin": {
+   "revenue": 0.042,
+   "order_quantity": 0.01,
+   "discount_applied": -0.493,
+   "margin": 1.0,
+   "lead_time_days": 0.001,
+   "unit_price": -0.012
+  },
+  "lead_time_days": {
+   "revenue": -0.004,
+   "order_quantity": -0.006,
+   "discount_applied": -0.029,
+   "margin": 0.001,
+   "lead_time_days": 1.0,
+   "unit_price": -0.009
+  },
+  "unit_price": {
+   "revenue": 0.752,
+   "order_quantity": 0.003,
+   "discount_applied": 0.014,
+   "margin": -0.012,
+   "lead_time_days": -0.009,
+   "unit_price": 1.0
+  }
+ },
+ "corr_spearman": {
+  "revenue": {
+   "revenue": 1.0,
+   "order_quantity": 0.571,
+   "discount_applied": -0.083,
+   "margin": 0.028,
+   "lead_time_days": -0.005,
+   "unit_price": 0.769
+  },
+  "order_quantity": {
+   "revenue": 0.571,
+   "order_quantity": 1.0,
+   "discount_applied": -0.014,
+   "margin": 0.007,
+   "lead_time_days": -0.006,
+   "unit_price": -0.001
+  },
+  "discount_applied": {
+   "revenue": -0.083,
+   "order_quantity": -0.014,
+   "discount_applied": 1.0,
+   "margin": -0.345,
+   "lead_time_days": -0.029,
+   "unit_price": 0.005
+  },
+  "margin": {
+   "revenue": 0.028,
+   "order_quantity": 0.007,
+   "discount_applied": -0.345,
+   "margin": 1.0,
+   "lead_time_days": -0.001,
+   "unit_price": -0.012
+  },
+  "lead_time_days": {
+   "revenue": -0.005,
+   "order_quantity": -0.006,
+   "discount_applied": -0.029,
+   "margin": -0.001,
+   "lead_time_days": 1.0,
+   "unit_price": -0.004
+  },
+  "unit_price": {
+   "revenue": 0.769,
+   "order_quantity": -0.001,
+   "discount_applied": 0.005,
+   "margin": -0.012,
+   "lead_time_days": -0.004,
+   "unit_price": 1.0
+  }
+ },
+ "h1_qty_spearman": [
+  -0.014476951563268128,
+  0.19566725015503447
+ ],
+ "h1_qty_kruskal": [
+  3.8278776970620987,
+  0.6999559501961092
+ ],
+ "h1_margin_spearman": [
+  -0.3448043560743852,
+  6.846588940366309e-222
+ ],
+ "h1_ols_margin": {
+  "coef": -1.0090736429678548,
+  "ci": [
+   -1.048159039840117,
+   -0.9699882460955926
+  ],
+  "r2": 0.24299486112694813,
+  "p": 0.0
+ },
+ "h1_ols_qty": {
+  "coef": -0.20394471053522661,
+  "ci": [
+   -0.7967707469738599,
+   0.3888813259034067
+  ],
+  "r2": 0.0002914332037710077,
+  "p": 0.5000947893189632
+ },
+ "by_discount": [
+  {
+   "discount_applied": 0.05,
+   "orders": 2348,
+   "qty": 4.5545,
+   "margin": 0.3433,
+   "revenue": 23042203.83,
+   "profit": 7859807.54,
+   "profit_share": 0.3686,
+   "order_share": 0.2938
+  },
+  {
+   "discount_applied": 0.075,
+   "orders": 2005,
+   "qty": 4.5756,
+   "margin": 0.3259,
+   "revenue": 19757171.385,
+   "profit": 6384743.175,
+   "profit_share": 0.2994,
+   "order_share": 0.2509
+  },
+  {
+   "discount_applied": 0.1,
+   "orders": 1346,
+   "qty": 4.4941,
+   "margin": 0.295,
+   "revenue": 12043924.02,
+   "profit": 3552435.19,
+   "profit_share": 0.1666,
+   "order_share": 0.1684
+  },
+  {
+   "discount_applied": 0.15,
+   "orders": 959,
+   "qty": 4.4286,
+   "margin": 0.2615,
+   "revenue": 7985620.12,
+   "profit": 2125608.79,
+   "profit_share": 0.0997,
+   "order_share": 0.12
+  },
+  {
+   "discount_applied": 0.2,
+   "orders": 666,
+   "qty": 4.461,
+   "margin": 0.2126,
+   "revenue": 5540878.56,
+   "profit": 1181101.21,
+   "profit_share": 0.0554,
+   "order_share": 0.0833
+  },
+  {
+   "discount_applied": 0.3,
+   "orders": 321,
+   "qty": 4.5234,
+   "margin": 0.1127,
+   "revenue": 2437604.05,
+   "profit": 268931.14,
+   "profit_share": 0.0126,
+   "order_share": 0.0402
+  },
+  {
+   "discount_applied": 0.4,
+   "orders": 346,
+   "qty": 4.552,
+   "margin": -0.0349,
+   "revenue": 2335977.78,
+   "profit": -47316.18,
+   "profit_share": -0.0022,
+   "order_share": 0.0433
+  }
+ ],
+ "neg_margin_orders": 373,
+ "neg_margin_disc": [
+  0.15,
+  0.2,
+  0.3,
+  0.4
+ ],
+ "total_profit": 21325310.865,
+ "total_revenue": 73143379.745,
+ "whatif_cap20": {
+  "orders": 667,
+  "share": 0.08346890251532975,
+  "gain": 1126888.41,
+  "gain_pct": 0.05284276591013249,
+  "profit_share_hi": 0.010392109235965398
+ },
+ "by_channel": [
+  {
+   "sales_channel": "Distributor",
+   "orders": 1375,
+   "rev_median": 6287.28,
+   "margin": 0.288,
+   "disc": 0.113,
+   "lead": 20.872
+  },
+  {
+   "sales_channel": "In-Store",
+   "orders": 3298,
+   "rev_median": 6046.415,
+   "margin": 0.284,
+   "disc": 0.114,
+   "lead": 20.514
+  },
+  {
+   "sales_channel": "Online",
+   "orders": 2425,
+   "rev_median": 6073.55,
+   "margin": 0.281,
+   "disc": 0.116,
+   "lead": 20.874
+  },
+  {
+   "sales_channel": "Wholesale",
+   "orders": 893,
+   "rev_median": 6296.66,
+   "margin": 0.289,
+   "disc": 0.113,
+   "lead": 20.408
+  }
+ ],
+ "channel_rev_kruskal": [
+  0.5331396979457789,
+  0.9115527219062076
+ ],
+ "channel_margin_kruskal": [
+  2.381721449861629,
+  0.49704623854940866
+ ],
+ "weeks": 134,
+ "adf": [
+  -6.947929613463556,
+  9.861688485448187e-10
+ ],
+ "kpss": [
+  0.04463201600045461,
+  0.1
+ ],
+ "trend": {
+  "slope": -57.98008939014198,
+  "p": 0.8074803205588644,
+  "rel_per_year": -0.005578842940767649
+ },
+ "season_month_kruskal": [
+  15.12298387096773,
+  0.1769356257913643
+ ],
+ "monthly_cv": 0.1060060042746981,
+ "monthly_min_max": [
+  1936393.13,
+  2811010.6275,
+  2357217.5310483873
+ ],
+ "season_weekly_month_kruskal": [
+  16.68832627663477,
+  0.11743882021019171
+ ],
+ "dow_orders": {
+  "0": 1146,
+  "1": 1114,
+  "2": 1099,
+  "3": 1168,
+  "4": 1112,
+  "5": 1194,
+  "6": 1158
+ },
+ "dow_kruskal": [
+  10.459775958249793,
+  0.10657788590203755
+ ],
+ "acf": {
+  "1": 0.14448559925686602,
+  "2": 0.05322386405298235,
+  "4": -0.23480621270087088,
+  "13": -0.07798185276628472,
+  "26": -0.07693268758700039,
+  "52": 0.24725833579632472
+ },
+ "acf_ci": 0.16931821141394657,
+ "stl_seasonal_strength": 0.7835379346406801,
+ "stl_trend_strength": 0.0002410168057691564,
+ "split": {
+  "train": 107,
+  "test": 27,
+  "train_end": "2020-06-21",
+  "test_start": "2020-06-28"
+ },
+ "arima_order": [
+  0,
+  1,
+  2
+ ],
+ "ts_test": {
+  "O'rtacha (train)": {
+   "MAE": 79974.83977673935,
+   "RMSE": 91651.04300706548,
+   "WAPE": 0.14974679768559343
+  },
+  "Naive (oxirgi hafta)": {
+   "MAE": 83178.42796296297,
+   "RMSE": 96919.23477801333,
+   "WAPE": 0.15574527262258123
+  },
+  "Seasonal naive (52 hafta)": {
+   "MAE": 101159.7452777778,
+   "RMSE": 130114.84278098849,
+   "WAPE": 0.1894139200819437
+  },
+  "ARIMA": {
+   "MAE": 79706.52829642895,
+   "RMSE": 91322.76966878728,
+   "WAPE": 0.14924440486966623
+  },
+  "Chiziqli regressiya (trend+oy)": {
+   "MAE": 84583.68729456194,
+   "RMSE": 105729.7377145017,
+   "WAPE": 0.15837651371555742
+  },
+  "Random Forest (trend+hafta)": {
+   "MAE": 80321.07716454465,
+   "RMSE": 94872.52294937818,
+   "WAPE": 0.15039510082952734
+  }
+ },
+ "arima_ljung_p": 0.12106006439788083,
+ "ts_roll_mae_mean": {
+  "O'rtacha (train)": 80806.6,
+  "Naive (oxirgi hafta)": 101918.3,
+  "Seasonal naive (52 hafta)": 103416.3,
+  "ARIMA": 81577.1,
+  "Chiziqli regressiya (trend+oy)": 90380.3,
+  "Random Forest (trend+hafta)": 81485.1
+ },
+ "ts_roll_mae_std": {
+  "O'rtacha (train)": 18017.9,
+  "Naive (oxirgi hafta)": 30944.3,
+  "Seasonal naive (52 hafta)": 12988.3,
+  "ARIMA": 18564.0,
+  "Chiziqli regressiya (trend+oy)": 11993.6,
+  "Random Forest (trend+hafta)": 18605.1
+ },
+ "roll_folds": 5,
+ "cust_month_zero_share": 0.004666666666666667,
+ "cust_months": 30,
+ "late_threshold": 27.0,
+ "cls_split": {
+  "train": 4866,
+  "test": 3125,
+  "base_rate_train": 0.2424989724619811,
+  "base_rate_test": 0.25024
+ },
+ "cls": {
+  "Dummy (taqsimot bo'yicha)": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "pr_auc": 0.25024,
+   "roc_auc": 0.5
+  },
+  "Logistik regressiya": {
+   "precision": 0.24511657214870824,
+   "recall": 0.49744245524296676,
+   "f1": 0.3284086112283664,
+   "pr_auc": 0.24854008077265072,
+   "roc_auc": 0.49615604188566265
+  },
+  "Qaror daraxti": {
+   "precision": 0.24782293178519593,
+   "recall": 0.8734015345268542,
+   "f1": 0.38609383832673827,
+   "pr_auc": 0.24783718378095881,
+   "roc_auc": 0.49336844908870414
+  },
+  "Random Forest": {
+   "precision": 0.2489051094890511,
+   "recall": 0.4360613810741688,
+   "f1": 0.31691449814126393,
+   "pr_auc": 0.2437258599805114,
+   "roc_auc": 0.489213121088774
+  },
+  "Gradient Boosting": {
+   "precision": 0.24653739612188366,
+   "recall": 0.45524296675191817,
+   "f1": 0.3198562443845463,
+   "pr_auc": 0.240559843189015,
+   "roc_auc": 0.4846530941052032
+  }
+ },
+ "cls_cm": {
+  "Dummy (taqsimot bo'yicha)": [
+   [
+    2343,
+    0
+   ],
+   [
+    782,
+    0
+   ]
+  ],
+  "Logistik regressiya": [
+   [
+    1145,
+    1198
+   ],
+   [
+    393,
+    389
+   ]
+  ],
+  "Qaror daraxti": [
+   [
+    270,
+    2073
+   ],
+   [
+    99,
+    683
+   ]
+  ],
+  "Random Forest": [
+   [
+    1314,
+    1029
+   ],
+   [
+    441,
+    341
+   ]
+  ],
+  "Gradient Boosting": [
+   [
+    1255,
+    1088
+   ],
+   [
+    426,
+    356
+   ]
+  ]
+ },
+ "lead_by_channel_kw_p": 0.26183862267884556,
+ "lead_by_wh_kw_p": 0.23193982096026547,
+ "lead_ship_corr": 0.9388730208983275,
+ "cust_feats": {
+  "orders": {
+   "mean": 159.82,
+   "std": 14.231,
+   "min": 135.0,
+   "max": 210.0
+  },
+  "revenue": {
+   "mean": 1462867.595,
+   "std": 181677.549,
+   "min": 1175020.708,
+   "max": 2012877.315
+  },
+  "avg_discount": {
+   "mean": 0.114,
+   "std": 0.007,
+   "min": 0.099,
+   "max": 0.133
+  },
+  "avg_margin": {
+   "mean": 0.284,
+   "std": 0.014,
+   "min": 0.252,
+   "max": 0.322
+  },
+  "online_share": {
+   "mean": 0.304,
+   "std": 0.035,
+   "min": 0.231,
+   "max": 0.375
+  },
+  "avg_lead": {
+   "mean": 20.674,
+   "std": 0.699,
+   "min": 19.348,
+   "max": 22.64
+  },
+  "recency_days": {
+   "mean": 5.1,
+   "std": 5.396,
+   "min": 0.0,
+   "max": 28.0
+  }
+ },
+ "clus_cust": [
+  {
+   "k": 2,
+   "km_sil": 0.1972457927365672,
+   "km_db": 1.7001601123344452,
+   "ag_sil": 0.15651932338462365,
+   "ag_db": 1.9539939410763338,
+   "inertia": 234.1365962806684
+  },
+  {
+   "k": 3,
+   "km_sil": 0.1690882400683886,
+   "km_db": 1.6355583277651071,
+   "ag_sil": 0.16260249207198915,
+   "ag_db": 1.6637914608230968,
+   "inertia": 197.58926235170165
+  },
+  {
+   "k": 4,
+   "km_sil": 0.184514465977361,
+   "km_db": 1.4810900593167453,
+   "ag_sil": 0.13247583573006558,
+   "ag_db": 1.460579476614401,
+   "inertia": 172.16471763386556
+  },
+  {
+   "k": 5,
+   "km_sil": 0.1946565322359843,
+   "km_db": 1.3088155783274433,
+   "ag_sil": 0.1639084740509702,
+   "ag_db": 1.358787404323748,
+   "inertia": 152.62845344489307
+  },
+  {
+   "k": 6,
+   "km_sil": 0.19852805645001542,
+   "km_db": 1.3385668732864344,
+   "ag_sil": 0.17009206332777022,
+   "ag_db": 1.345071416942129,
+   "inertia": 136.67341285151736
+  }
+ ],
+ "clus_prod": [
+  {
+   "k": 2,
+   "km_sil": 0.24170141313995486,
+   "km_db": 1.507079390080548,
+   "ag_sil": 0.2949368468059818,
+   "ag_db": 1.4632761002548684,
+   "inertia": 203.30967304803272
+  },
+  {
+   "k": 3,
+   "km_sil": 0.23430225342653274,
+   "km_db": 1.3447193555477182,
+   "ag_sil": 0.19889661970480774,
+   "ag_db": 1.4864651759179057,
+   "inertia": 161.7963104736226
+  },
+  {
+   "k": 4,
+   "km_sil": 0.2559466720674599,
+   "km_db": 1.2065869243026242,
+   "ag_sil": 0.23519328309949705,
+   "ag_db": 1.2620271174749627,
+   "inertia": 134.23049679173096
+  },
+  {
+   "k": 5,
+   "km_sil": 0.2391783323095188,
+   "km_db": 1.3016781056955504,
+   "ag_sil": 0.246792508207974,
+   "ag_db": 1.1573072676651868,
+   "inertia": 118.87825683375445
+  },
+  {
+   "k": 6,
+   "km_sil": 0.2130097243560634,
+   "km_db": 1.2985821402013695,
+   "ag_sil": 0.23627613401996472,
+   "ag_db": 1.1049116547545952,
+   "inertia": 107.2584437868599
+  }
+ ],
+ "prod_feats_corr_price_margin": 0.10182298932606838,
+ "prod_best_k": 4,
+ "prod_cluster_profile": [
+  {
+   "cluster": 0,
+   "n": 5,
+   "revenue": 6784461.708,
+   "avg_price": 2329.556,
+   "avg_margin": 0.266,
+   "avg_discount": 0.119
+  },
+  {
+   "cluster": 1,
+   "n": 18,
+   "revenue": 30883556.368,
+   "avg_price": 2373.887,
+   "avg_margin": 0.292,
+   "avg_discount": 0.112
+  },
+  {
+   "cluster": 2,
+   "n": 15,
+   "revenue": 23651795.29,
+   "avg_price": 2220.388,
+   "avg_margin": 0.276,
+   "avg_discount": 0.119
+  },
+  {
+   "cluster": 3,
+   "n": 9,
+   "revenue": 11823566.38,
+   "avg_price": 2178.281,
+   "avg_margin": 0.294,
+   "avg_discount": 0.11
+  }
+ ],
+ "cust_best_k": 6,
+ "best_ts": "ARIMA"
+}
